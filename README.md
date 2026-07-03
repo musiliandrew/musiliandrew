@@ -162,7 +162,7 @@ No description available
 ## 🔥 Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#2](https://github.com/musiliandrew/musiliandrew/pull/2) in [musiliandrew/musiliandrew](https://github.com/musiliandrew/musiliandrew)
+1. 🗣 Commented on [#13](https://github.com/Younesfdj/gitfut/issues/13#issuecomment-4873819965) in [Younesfdj/gitfut](https://github.com/Younesfdj/gitfut)
 <!--END_SECTION:activity-->
 
 ---
