@@ -80,7 +80,7 @@ No description available
 ![JavaScript](https://img.shields.io/badge/-JavaScript-blue?style=flat-square)
 
 🌐 **Live Demo:** [https://careerscope.me](https://careerscope.me)
-🔄 **Last Updated:** Jun 2026
+🔄 **Last Updated:** Jul 2026
 
 ### 4. [carbonCore_Backend](https://github.com/musiliandrew/carbonCore_Backend)
 No description available
