@@ -82,20 +82,19 @@ No description available
 🌐 **Live Demo:** [https://careerscope.me](https://careerscope.me)
 🔄 **Last Updated:** Jul 2026
 
-### 4. [carbonCore_Backend](https://github.com/musiliandrew/carbonCore_Backend)
+### 4. [Decision_Engine](https://github.com/musiliandrew/Decision_Engine)
+A stateless AI reasoning microservice for the CareerScoper platform. It evaluates candidate-to-job fit, calculates objective readiness scores, and generates explainable reasoning traces using Google Gemini. Built with FastAPI and pydantic-ai, it operates as a high-performance, pure inference engine with zero database dependencies.
+
+![Python](https://img.shields.io/badge/-Python-blue?style=flat-square) ![Stars](https://img.shields.io/badge/⭐-1-yellow?style=flat-square) ![Commits](https://img.shields.io/badge/📝-7_commits-lightgrey?style=flat-square)
+
+🔄 **Last Updated:** Jul 2026
+
+### 5. [carbonCore_Backend](https://github.com/musiliandrew/carbonCore_Backend)
 No description available
 
 ![Python](https://img.shields.io/badge/-Python-blue?style=flat-square) ![Stars](https://img.shields.io/badge/⭐-1-yellow?style=flat-square) ![Contributors](https://img.shields.io/badge/👥-2-purple?style=flat-square) ![Commits](https://img.shields.io/badge/📝-4_commits-lightgrey?style=flat-square)
 
 🔄 **Last Updated:** Jan 2026
-
-### 5. [pesamali_webpage](https://github.com/musiliandrew/pesamali_webpage)
-No description available
-
-![TypeScript](https://img.shields.io/badge/-TypeScript-blue?style=flat-square)
-
-🌐 **Live Demo:** [https://pesamali-webpage.vercel.app](https://pesamali-webpage.vercel.app)
-🔄 **Last Updated:** Apr 2026
 ---
 
 ## 📊 Systems Analytics & Activity Core
